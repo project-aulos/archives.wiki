@@ -1,4 +1,4 @@
-[[data structures|Data-Structures]]
+[data structures](Data-Structures)
 # Python 문법 정리
 - c언어와 비교해 다른 점들을 위주로 기술하였음
 - '#' 이후의 문장은 코드에 대한 주석
