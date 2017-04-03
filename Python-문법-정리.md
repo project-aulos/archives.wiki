@@ -19,7 +19,7 @@
    * [3. Dictionaries](#3-dictionaries)
    * [4. Tuples](#4-tuples)
 
-* [Part C. Loof문](#part-c-loof문)
+* [Part C. Loop문](#part-c-loop문)
 
 * [Part D. 자주쓰는 라이브러리와 함수들](#part-d-자주쓰는-라이브러리와-함수들)
    * [1. Lambda function](#1-lambda-function)
@@ -308,7 +308,7 @@ print d[(1, 2)]    # "1" - d[(1, 3)] 을 출력하면 error
 
 ***
 
-## Part C. Loof문
+## Part C. Loop문
 : while문은 사실 상 C언어와 다를 것이 없으므로 생략하고 for문만 다룸
 
 **기본 방식 1.**
